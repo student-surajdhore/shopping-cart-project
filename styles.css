@@ -1,0 +1,45 @@
+/* Reset the sizing model to be easier to reason about */
+* { box-sizing: border-box; }
+
+/* Base page styles */
+body {
+  font-family: system-ui, -apple-system, Arial, sans-serif; /* clean default font stack */
+  background: #f6f7fb; /* light gray background */
+  color: #222; /* dark text for readability */
+  margin: 0; /* remove default browser margin */
+}
+
+/* Wrap content in a centered card */
+.container {
+  max-width: 800px;     /* keep line-length comfortable */
+  margin: 40px auto;    /* center horizontally with top/bottom space */
+  padding: 20px;        /* inner spacing */
+  background: #fff;     /* white card */
+  border-radius: 16px;  /* rounded corners */
+  box-shadow: 0 10px 30px rgba(0,0,0,.06); /* soft shadow */
+}
+
+h1 { margin-top: 0; }    /* remove extra space above the main title */
+
+section { 
+  margin: 24px 0;        /* space between sections */
+}
+
+ul {
+  margin: 8px 0 0;       /* small space above the list */
+  padding: 0 0 0 20px;   /* indent list bullets */
+}
+
+/* highlight the final total section */
+.total {
+  background: #f9fafb;
+  padding: 12px 16px;
+  border-radius: 12px;
+}
+
+footer {
+  margin-top: 24px;
+  font-size: 12px;
+  color: #666;
+  text-align: center;
+}

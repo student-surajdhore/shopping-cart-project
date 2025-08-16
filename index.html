@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Sets the character encoding so all symbols render correctly -->
+  <meta charset="UTF-8">
+  <!-- Makes the page responsive on mobile screens -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Cart — Map, Filter, Reduce</title>
+  <!-- Link to the external CSS file -->
+  <link rel="stylesheet" href="styles.css">
+  <!-- Load our JavaScript; 'defer' waits until HTML is parsed -->
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main class="container">
+    <h1>🛍️ Shopping Cart — Map · Filter · Reduce</h1>
+
+    <section>
+      <h2>Cart (Input Data)</h2>
+      <!-- We will fill this list from JavaScript -->
+      <ul id="cart-list"></ul>
+    </section>
+
+    <section>
+      <h2>Item Totals (map)</h2>
+      <ul id="item-totals"></ul>
+    </section>
+
+    <section>
+      <h2>Expensive Items ≥ ₹1000 (filter)</h2>
+      <ul id="filtered-list"></ul>
+    </section>
+
+    <section class="total">
+      <h2>Grand Total (reduce)</h2>
+      <p id="grand-total"></p>
+    </section>
+
+    <footer><p>Made for Suraj — learn by code 😄</p></footer>
+  </main>
+</body>
+</html>
